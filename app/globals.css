@@ -1,0 +1,48 @@
+@import url('https://cdn.jsdelivr.net/gh/sunn-us/SUITE/fonts/variable/woff2/SUITE-Variable.css');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  background: #b9dbf9;
+  color: #111111;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: 'SUITE Variable', 'SUITE', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+button {
+  font-family: inherit;
+}
+
+input[type='number'] {
+  -moz-appearance: textfield;
+}
+
+input[type='number']::-webkit-outer-spin-button,
+input[type='number']::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+@layer components {
+  .card-base {
+    @apply w-full rounded-2xl bg-white border border-oompaa-border p-4 text-left transition active:scale-[0.98];
+  }
+  .card-selected {
+    @apply border-2 border-oompaa-point bg-oompaa-point-soft;
+  }
+  .cta-btn {
+    @apply w-full py-4 rounded-full bg-oompaa-point text-white font-semibold uppercase tracking-widest text-sm transition-all active:scale-[0.98] hover:brightness-110 disabled:bg-oompaa-point/40 disabled:active:scale-100;
+  }
+  .ghost-btn {
+    @apply w-full py-4 rounded-full border-2 border-oompaa-black text-oompaa-black font-semibold uppercase tracking-widest text-sm transition-all hover:bg-oompaa-black hover:text-white active:scale-[0.98];
+  }
+  .input-field {
+    @apply w-full px-4 py-3 rounded-2xl border border-oompaa-border bg-white text-oompaa-black text-lg font-medium focus:border-oompaa-point outline-none transition-colors;
+  }
+}
